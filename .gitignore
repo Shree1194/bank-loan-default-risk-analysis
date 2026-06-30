@@ -1,0 +1,14 @@
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+models/*.pkl
+models/*.joblib
+data/raw/*.zip
+data/raw/*.csv
+!data/raw/.gitkeep
+data/cleaned/*.csv
+images/*.png
+images/*.html
+reports/*.xlsx
+.env
